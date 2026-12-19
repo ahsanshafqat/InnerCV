@@ -1,0 +1,218 @@
+@import "tailwindcss";
+
+/* =========================================================
+   InnerCV Multi-Theme CSS Variable Engine (PulseCore Stack)
+   9 Admin-Configurable Themes (Light & Airy, Executive, Dark)
+   ========================================================= */
+
+:root,
+[data-theme="clean-sky"] {
+  --ic-canvas: #f4f7fb;
+  --ic-surface: #ffffff;
+  --ic-surface-alt: #f0f7ff;
+  --ic-panel: #e8f4fd;
+  --ic-border: #dbe7f3;
+  --ic-text: #0f172a;
+  --ic-muted: #475569;
+  --ic-nav-bg: #ffffff;
+  --ic-nav-text: #0f172a;
+  --ic-nav-muted: #475569;
+  --ic-nav-border: #e2e8f0;
+  --ic-primary: #0284c7;
+  --ic-primary-hover: #0369a1;
+  --ic-primary-soft: #e0f2fe;
+  --ic-primary-text: #ffffff;
+  --ic-hero-from: #0284c7;
+  --ic-hero-to: #0369a1;
+}
+
+[data-theme="mint-fresh"] {
+  --ic-canvas: #f2f9f7;
+  --ic-surface: #ffffff;
+  --ic-surface-alt: #f0fdfa;
+  --ic-panel: #e4faf5;
+  --ic-border: #cdeae3;
+  --ic-text: #0f172a;
+  --ic-muted: #475569;
+  --ic-nav-bg: #ffffff;
+  --ic-nav-text: #0f172a;
+  --ic-nav-muted: #475569;
+  --ic-nav-border: #d1fae5;
+  --ic-primary: #0d9488;
+  --ic-primary-hover: #0f766e;
+  --ic-primary-soft: #ccfbf1;
+  --ic-primary-text: #ffffff;
+  --ic-hero-from: #0d9488;
+  --ic-hero-to: #115e59;
+}
+
+[data-theme="classic-slate"] {
+  --ic-canvas: #f1f5f9;
+  --ic-surface: #ffffff;
+  --ic-surface-alt: #f8fafc;
+  --ic-panel: #e8eef5;
+  --ic-border: #cbd5e1;
+  --ic-text: #0f172a;
+  --ic-muted: #475569;
+  --ic-nav-bg: #ffffff;
+  --ic-nav-text: #0f172a;
+  --ic-nav-muted: #475569;
+  --ic-nav-border: #cbd5e1;
+  --ic-primary: #334155;
+  --ic-primary-hover: #1e293b;
+  --ic-primary-soft: #e2e8f0;
+  --ic-primary-text: #ffffff;
+  --ic-hero-from: #334155;
+  --ic-hero-to: #0f172a;
+}
+
+[data-theme="lavender-mist"] {
+  --ic-canvas: #f6f4ff;
+  --ic-surface: #ffffff;
+  --ic-surface-alt: #f5f3ff;
+  --ic-panel: #efeaff;
+  --ic-border: #ddd6fe;
+  --ic-text: #1e1b4b;
+  --ic-muted: #5b557d;
+  --ic-nav-bg: #ffffff;
+  --ic-nav-text: #1e1b4b;
+  --ic-nav-muted: #5b557d;
+  --ic-nav-border: #e9d5ff;
+  --ic-primary: #6d28d9;
+  --ic-primary-hover: #5b21b6;
+  --ic-primary-soft: #ede9fe;
+  --ic-primary-text: #ffffff;
+  --ic-hero-from: #6d28d9;
+  --ic-hero-to: #4c1d95;
+}
+
+[data-theme="warm-sand"] {
+  --ic-canvas: #faf7f2;
+  --ic-surface: #ffffff;
+  --ic-surface-alt: #fef8f2;
+  --ic-panel: #fef1e6;
+  --ic-border: #ead7c5;
+  --ic-text: #292524;
+  --ic-muted: #57534e;
+  --ic-nav-bg: #fffdf9;
+  --ic-nav-text: #292524;
+  --ic-nav-muted: #57534e;
+  --ic-nav-border: #e7e5e4;
+  --ic-primary: #c2410c;
+  --ic-primary-hover: #9a3412;
+  --ic-primary-soft: #ffedd5;
+  --ic-primary-text: #ffffff;
+  --ic-hero-from: #c2410c;
+  --ic-hero-to: #9a3412;
+}
+
+[data-theme="indigo-executive"] {
+  --ic-canvas: #eef2ff;
+  --ic-surface: #ffffff;
+  --ic-surface-alt: #f5f7ff;
+  --ic-panel: #e0e7ff;
+  --ic-border: #c7d2fe;
+  --ic-text: #0f172a;
+  --ic-muted: #475569;
+  --ic-nav-bg: #1e1b4b;
+  --ic-nav-text: #ffffff;
+  --ic-nav-muted: #c7d2fe;
+  --ic-nav-border: #312e81;
+  --ic-primary: #4338ca;
+  --ic-primary-hover: #3730a3;
+  --ic-primary-soft: #e0e7ff;
+  --ic-primary-text: #ffffff;
+  --ic-hero-from: #1e1b4b;
+  --ic-hero-to: #4338ca;
+}
+
+[data-theme="emerald-charcoal"] {
+  --ic-canvas: #f0fdf7;
+  --ic-surface: #ffffff;
+  --ic-surface-alt: #ecfdf5;
+  --ic-panel: #d1fae5;
+  --ic-border: #a7f3d0;
+  --ic-text: #0f172a;
+  --ic-muted: #475569;
+  --ic-nav-bg: #111827;
+  --ic-nav-text: #ffffff;
+  --ic-nav-muted: #9ca3af;
+  --ic-nav-border: #1f2937;
+  --ic-primary: #047857;
+  --ic-primary-hover: #065f46;
+  --ic-primary-soft: #d1fae5;
+  --ic-primary-text: #ffffff;
+  --ic-hero-from: #111827;
+  --ic-hero-to: #047857;
+}
+
+[data-theme="ocean-teal"] {
+  --ic-canvas: #f0f9fa;
+  --ic-surface: #ffffff;
+  --ic-surface-alt: #f0fdfa;
+  --ic-panel: #ccfbf1;
+  --ic-border: #99f6e4;
+  --ic-text: #0f172a;
+  --ic-muted: #475569;
+  --ic-nav-bg: #0f172a;
+  --ic-nav-text: #ffffff;
+  --ic-nav-muted: #94a3b8;
+  --ic-nav-border: #1e293b;
+  --ic-primary: #0f766e;
+  --ic-primary-hover: #115e59;
+  --ic-primary-soft: #ccfbf1;
+  --ic-primary-text: #ffffff;
+  --ic-hero-from: #0f172a;
+  --ic-hero-to: #0f766e;
+}
+
+[data-theme="dark-pro"] {
+  --ic-canvas: #0b1120;
+  --ic-surface: #111827;
+  --ic-surface-alt: #1e293b;
+  --ic-panel: #172033;
+  --ic-border: #273449;
+  --ic-text: #f1f5f9;
+  --ic-muted: #94a3b8;
+  --ic-nav-bg: #090e1a;
+  --ic-nav-text: #f8fafc;
+  --ic-nav-muted: #94a3b8;
+  --ic-nav-border: #1e293b;
+  --ic-primary: #38bdf8;
+  --ic-primary-hover: #0ea5e9;
+  --ic-primary-soft: #0c4a6e;
+  --ic-primary-text: #0b1120;
+  --ic-hero-from: #0f172a;
+  --ic-hero-to: #1e3a5f;
+}
+
+body {
+  background-color: var(--ic-canvas);
+  color: var(--ic-text);
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+}
+
+/* Clean Print / PDF Export: print ONLY the CV sheet, never navigation or private rating */
+@media print {
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .cv-print-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+}

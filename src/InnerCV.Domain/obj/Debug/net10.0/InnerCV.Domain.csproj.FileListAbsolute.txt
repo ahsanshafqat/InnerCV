@@ -1,0 +1,12 @@
+G:\Code\InnerCV\src\InnerCV.Domain\bin\Debug\net10.0\InnerCV.Domain.deps.json
+G:\Code\InnerCV\src\InnerCV.Domain\bin\Debug\net10.0\InnerCV.Domain.dll
+G:\Code\InnerCV\src\InnerCV.Domain\bin\Debug\net10.0\InnerCV.Domain.pdb
+G:\Code\InnerCV\src\InnerCV.Domain\obj\Debug\net10.0\InnerCV.Domain.GeneratedMSBuildEditorConfig.editorconfig
+G:\Code\InnerCV\src\InnerCV.Domain\obj\Debug\net10.0\InnerCV.Domain.AssemblyInfoInputs.cache
+G:\Code\InnerCV\src\InnerCV.Domain\obj\Debug\net10.0\InnerCV.Domain.AssemblyInfo.cs
+G:\Code\InnerCV\src\InnerCV.Domain\obj\Debug\net10.0\InnerCV.Domain.csproj.CoreCompileInputs.cache
+G:\Code\InnerCV\src\InnerCV.Domain\obj\Debug\net10.0\InnerCV.Domain.dll
+G:\Code\InnerCV\src\InnerCV.Domain\obj\Debug\net10.0\refint\InnerCV.Domain.dll
+G:\Code\InnerCV\src\InnerCV.Domain\obj\Debug\net10.0\InnerCV.Domain.pdb
+G:\Code\InnerCV\src\InnerCV.Domain\obj\Debug\net10.0\ref\InnerCV.Domain.dll
+G:\Code\InnerCV\src\InnerCV.Domain\obj\Debug\net10.0\InnerCV..0D85C3B8.Up2Date

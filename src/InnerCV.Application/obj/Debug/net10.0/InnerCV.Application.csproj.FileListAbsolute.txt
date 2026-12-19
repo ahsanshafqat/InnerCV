@@ -1,0 +1,15 @@
+G:\Code\InnerCV\src\InnerCV.Application\bin\Debug\net10.0\InnerCV.Application.deps.json
+G:\Code\InnerCV\src\InnerCV.Application\bin\Debug\net10.0\InnerCV.Application.dll
+G:\Code\InnerCV\src\InnerCV.Application\bin\Debug\net10.0\InnerCV.Application.pdb
+G:\Code\InnerCV\src\InnerCV.Application\bin\Debug\net10.0\InnerCV.Domain.dll
+G:\Code\InnerCV\src\InnerCV.Application\bin\Debug\net10.0\InnerCV.Domain.pdb
+G:\Code\InnerCV\src\InnerCV.Application\obj\Debug\net10.0\InnerCV.Application.csproj.AssemblyReference.cache
+G:\Code\InnerCV\src\InnerCV.Application\obj\Debug\net10.0\InnerCV.Application.GeneratedMSBuildEditorConfig.editorconfig
+G:\Code\InnerCV\src\InnerCV.Application\obj\Debug\net10.0\InnerCV.Application.AssemblyInfoInputs.cache
+G:\Code\InnerCV\src\InnerCV.Application\obj\Debug\net10.0\InnerCV.Application.AssemblyInfo.cs
+G:\Code\InnerCV\src\InnerCV.Application\obj\Debug\net10.0\InnerCV.Application.csproj.CoreCompileInputs.cache
+G:\Code\InnerCV\src\InnerCV.Application\obj\Debug\net10.0\InnerCV..6F8223DB.Up2Date
+G:\Code\InnerCV\src\InnerCV.Application\obj\Debug\net10.0\InnerCV.Application.dll
+G:\Code\InnerCV\src\InnerCV.Application\obj\Debug\net10.0\refint\InnerCV.Application.dll
+G:\Code\InnerCV\src\InnerCV.Application\obj\Debug\net10.0\InnerCV.Application.pdb
+G:\Code\InnerCV\src\InnerCV.Application\obj\Debug\net10.0\ref\InnerCV.Application.dll

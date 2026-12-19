@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "InnerCV.Domain/1.0.0": {
+        "runtime": {
+          "InnerCV.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "InnerCV.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
